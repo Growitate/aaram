@@ -1,0 +1,33 @@
+[
+  {
+    "id": "ARM-2026-6981",
+    "createdAt": "2026-11-23T14:29:24.872Z",
+    "customer": {
+      "name": "Ammu",
+      "email": "a81457715@gmail.com",
+      "phone": "9019218057",
+      "address": "Vijayanagara club road 2nd main",
+      "city": "Bangalore",
+      "state": "Karnataka",
+      "pincode": "5560079"
+    },
+    "items": [
+      {
+        "id": "aaram-aaram-savage-tiger-red-tshirt-mwt1a6uw",
+        "name": "AARAM Savage Tiger Back Print Red Streetwear T-Shirt",
+        "image": "/images/uploads/aaram-savage-tiger-red-tshirt-1-1795424319079-000d6a.jpg",
+        "size": "M",
+        "quantity": 1,
+        "unitPrice": 499,
+        "totalPrice": 499
+      }
+    ],
+    "subtotal": 499,
+    "shipping": 0,
+    "totalAmount": 499,
+    "paymentMethod": "Cash on Delivery",
+    "paymentStatus": "Pending",
+    "status": "Processing",
+    "notes": "Cash on Delivery order placed via storefront bag"
+  }
+]

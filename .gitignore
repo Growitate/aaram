@@ -145,6 +145,13 @@ vite.config.js.timestamp-*
 vite.config.ts.timestamp-*
 .vite/
 
+# Local admin credentials & sessions
+db/admin-auth.json
+db/admin-sessions.json
+db/razorpay-config.json
+db/razorpay-pending.json
+db/razorpay-webhook-events.json
+
 # Astro generated types
 .astro/
 
